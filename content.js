@@ -13,8 +13,8 @@
 window.PORTFOLIO = {
   profile: {
     firstName: "Ibrahima",
-    lastName: "Diouf",
-    role: { en: "Aspiring mechatronics engineer", fr: "Futur ingénieur en mécatronique" },
+    lastName: "DIOUF",
+    role: { en: "Aspiring Mechatronics Engineer", fr: "Futur ingénieur en mécatronique" },
     tagline: { en: "Engineering research enthusiast | Future innovator", fr: "Passionné de recherche en ingénierie | Futur innovateur" },
     statement: { en: "Engineering beyond boundaries.", fr: "L’ingénierie au-delà des limites." },
     support: {
@@ -28,13 +28,13 @@ window.PORTFOLIO = {
     about: {
       en: [
         "I am a Senegalese engineering student pursuing mechanical engineering studies and progressively developing my expertise toward mechatronics and aerospace.",
-        "My scientific interests include robotics, aerospace technologies, intelligent mechanical systems and human-machine interaction.",
+        "My scientific interests include robotics, aerospace technologies, intelligent mechanical systems and human assistance.",
         "I am particularly interested in engineering solutions that combine mechanical design, electronics, control systems and intelligent technologies.",
         "I enjoy understanding complex technical problems, exploring unconventional approaches and transforming ideas into practical engineering concepts."
       ],
       fr: [
         "Élève ingénieur sénégalais, je poursuis des études de génie mécanique et je développe progressivement mes compétences vers la mécatronique et l’aéronautique.",
-        "Mes centres d’intérêt scientifiques sont la robotique, les technologies aérospatiales, les systèmes mécaniques intelligents et l’interaction homme-machine.",
+        "Mes centres d’intérêt scientifiques sont la robotique, les technologies aérospatiales, les systèmes mécaniques intelligents et l’assistance humaine.",
         "Je m’intéresse particulièrement aux solutions qui associent conception mécanique, électronique, automatique et technologies intelligentes.",
         "J’aime comprendre les problèmes techniques complexes, explorer des approches inhabituelles et transformer des idées en concepts d’ingénierie concrets."
       ]
@@ -83,7 +83,7 @@ window.PORTFOLIO = {
   contact: {
     email: "boydiouf2005@gmail.com",
     github: "https://github.com/iboudiouf29",
-    linkedin: "",          /* paste your LinkedIn address here */
+    linkedin: "https://www.linkedin.com/in/ibrahima-diouf-3a6541319",          /* paste your LinkedIn address here */
     formEndpoint: ""       /* optional: a Formspree-type address to receive messages directly */
   },
 
@@ -134,7 +134,7 @@ window.PORTFOLIO = {
       title: { en: "Programming", fr: "Programmation" },
       items: [
         { name: { en: "Arduino programming", fr: "Programmation Arduino" }, level: { en: "Beginner", fr: "Débutant" }, projects: ["smart-arena"] },
-        { name: { en: "MATLAB scripting", fr: "Scripts MATLAB" }, level: { en: "Beginner", fr: "Débutant" }, projects: [], certificate: true }
+        { name: { en: "MATLAB scripting", fr: "Scripts MATLAB" }, level: { en: "Intermediate", fr: "Intermédiaire" }, projects: [], certificate: true }
       ]
     }
   ],
@@ -410,7 +410,7 @@ window.PORTFOLIO = {
       context: { en: "DUT internship, SOPASEN electrical department", fr: "Stage de DUT, service électrique de la SOPASEN" },
       period: "07–08 / 2026",
       supervisor: "M. Ababacar Ndiaye (ESP), M. Nourou Thiam (SOPASEN)",
-      cover: "img/niam-ship.webp",
+      cover: "niam-ship.webp",
       tags: [{ en: "Power balance", fr: "Bilan de puissance" }, { en: "Protection", fr: "Protections" }, { en: "Single-line diagram", fr: "Schéma unifilaire" }, { en: "Marine installations", fr: "Installations marines" }],
       facts: [
         { label: { en: "Connected load", fr: "Puissance installée" }, value: { en: "≈ 156 kW", fr: "≈ 156 kW" } },
@@ -476,7 +476,7 @@ window.PORTFOLIO = {
       context: { en: "Manufacturing project, DUT 2 Mechanical Engineering", fr: "Projet de réalisation, DUT 2 Génie Mécanique" },
       period: "2025–2026",
       supervisor: "M. Dieye",
-      cover: "img/scaffold-built.webp",
+      cover: "scaffold-built.webp",
       tags: [{ en: "Sheet metal", fr: "Tôlerie" }, { en: "Press-brake bending", fr: "Pliage à la presse" }, { en: "Spot and arc welding", fr: "Soudage par points et à l’arc" }, { en: "Bolting", fr: "Boulonnage" }],
       facts: [],
       sections: {

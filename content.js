@@ -23,7 +23,7 @@ window.PORTFOLIO = {
     },
     location: "Dakar, Sénégal",
     coordinates: "14.69° N  17.44° W",
-    portrait: "img/portrait.webp",
+    portrait: "portrait.webp",
 
     about: {
       en: [
@@ -88,12 +88,12 @@ window.PORTFOLIO = {
   },
 
   cv: {
-    fr: { file: "cv/CV_Ibrahima_DIOUF_FR.pdf", image: "img/cv-fr.webp" },
-    en: { file: "cv/CV_Ibrahima_DIOUF_EN.pdf", image: "img/cv-en.webp" }
+    fr: { file: "CV_Ibrahima_DIOUF_FR.pdf", image: "cv-fr.webp" },
+    en: { file: "CV_Ibrahima_DIOUF_EN.pdf", image: "cv-en.webp" }
   },
 
   certifications: [
-    { name: "MATLAB Onramp", issuer: "MathWorks, 2026", image: "img/matlab-certificate.webp" },
+    { name: "MATLAB Onramp", issuer: "MathWorks, 2026", image: "matlab-certificate.webp" },
     { name: "Simulink Onramp", issuer: "MathWorks" }
   ],
 
@@ -341,7 +341,7 @@ window.PORTFOLIO = {
       period: "2025–2026",
       team: ["Stanislas Diamé Sarr", "Assane Ndir", "Ibrahima Diouf"],
       supervisor: "M. Adjibade",
-      cover: "img/bench-cad.webp", coverFit: "contain",
+      cover: "bench-cad.webp", coverFit: "contain",
       tags: ["SolidWorks", "RDM7", { en: "Buckling", fr: "Flambement" }, { en: "Deflection", fr: "Flèche" }],
       facts: [
         { label: { en: "Design load", fr: "Charge de calcul" }, value: "5 kN" },
@@ -390,12 +390,12 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/bench-cad.webp", caption: { en: "CAD model of the frame and portal", fr: "Modèle CAO du bâti et du portique" } },
-        { src: "img/bench-drawing.webp", caption: { en: "Assembly drawing", fr: "Dessin d’ensemble" } },
-        { src: "img/bench-frame.webp", caption: { en: "Drawing of the base frame", fr: "Plan du bâti" } },
-        { src: "img/bench-deflection.webp", caption: { en: "RDM7: crossbeam deflection", fr: "RDM7 : flèche de la traverse" } },
-        { src: "img/bench-moment.webp", caption: { en: "RDM7: bending moment", fr: "RDM7 : moment fléchissant" } },
-        { src: "img/bench-stress.webp", caption: { en: "RDM7: normal stress", fr: "RDM7 : contrainte normale" } }
+        { src: "bench-cad.webp", caption: { en: "CAD model of the frame and portal", fr: "Modèle CAO du bâti et du portique" } },
+        { src: "bench-drawing.webp", caption: { en: "Assembly drawing", fr: "Dessin d’ensemble" } },
+        { src: "bench-frame.webp", caption: { en: "Drawing of the base frame", fr: "Plan du bâti" } },
+        { src: "bench-deflection.webp", caption: { en: "RDM7: crossbeam deflection", fr: "RDM7 : flèche de la traverse" } },
+        { src: "bench-moment.webp", caption: { en: "RDM7: bending moment", fr: "RDM7 : moment fléchissant" } },
+        { src: "bench-stress.webp", caption: { en: "RDM7: normal stress", fr: "RDM7 : contrainte normale" } }
       ]
     },
 
@@ -457,11 +457,11 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/niam-ship.webp", caption: { en: "The Niam Niokho at the quay", fr: "Le Niam Niokho à quai" } },
-        { src: "img/niam-generator.webp", caption: { en: "Generator set in the engine room", fr: "Groupe électrogène en salle des machines" } },
-        { src: "img/niam-cabinet.webp", caption: { en: "Electrical cabinet on board", fr: "Armoire électrique à bord" } },
-        { src: "img/niam-motor.webp", caption: { en: "Motor repair during the internship", fr: "Réparation d’un moteur pendant le stage" } },
-        { src: "img/niam-diagram.webp", caption: { en: "General single-line diagram", fr: "Schéma unifilaire général" } }
+        { src: "niam-ship.webp", caption: { en: "The Niam Niokho at the quay", fr: "Le Niam Niokho à quai" } },
+        { src: "niam-generator.webp", caption: { en: "Generator set in the engine room", fr: "Groupe électrogène en salle des machines" } },
+        { src: "niam-cabinet.webp", caption: { en: "Electrical cabinet on board", fr: "Armoire électrique à bord" } },
+        { src: "niam-motor.webp", caption: { en: "Motor repair during the internship", fr: "Réparation d’un moteur pendant le stage" } },
+        { src: "niam-diagram.webp", caption: { en: "General single-line diagram", fr: "Schéma unifilaire général" } }
       ]
     },
 
@@ -521,8 +521,8 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/scaffold-built.webp", caption: { en: "The scaffold as built", fr: "L’échafaudage réalisé" } },
-        { src: "img/scaffold-cad.webp", caption: { en: "3D model of the selected design", fr: "Modèle 3D de la version retenue" } }
+        { src: "scaffold-built.webp", caption: { en: "The scaffold as built", fr: "L’échafaudage réalisé" } },
+        { src: "scaffold-cad.webp", caption: { en: "3D model of the selected design", fr: "Modèle 3D de la version retenue" } }
       ]
     },
 
@@ -595,7 +595,7 @@ window.PORTFOLIO = {
         fr: "Assemblage SolidWorks d’une presse à mandrin à pignon-crémaillère avec sa mise en plan, et un exercice CATIA V5."
       },
       context: { en: "CAD work", fr: "Travaux de CAO" },
-      cover: "img/press-cad.webp",
+      cover: "press-cad.webp",
       coverFit: "contain",
       tags: ["SolidWorks", "CATIA V5", { en: "Exploded view", fr: "Vue éclatée" }, { en: "Bill of materials", fr: "Nomenclature" }],
       facts: [
@@ -644,9 +644,9 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/press-cad.webp", caption: { en: "Assembly model", fr: "Modèle d’assemblage" } },
-        { src: "img/press-drawing.webp", caption: { en: "Drawing sheet with exploded view", fr: "Mise en plan avec vue éclatée" } },
-        { src: "img/catia-exercise.webp", small: true, caption: { en: "CATIA V5 assembly exercise (file preview)", fr: "Exercice d’assemblage CATIA V5 (aperçu du fichier)" } }
+        { src: "press-cad.webp", caption: { en: "Assembly model", fr: "Modèle d’assemblage" } },
+        { src: "press-drawing.webp", caption: { en: "Drawing sheet with exploded view", fr: "Mise en plan avec vue éclatée" } },
+        { src: "catia-exercise.webp", small: true, caption: { en: "CATIA V5 assembly exercise (file preview)", fr: "Exercice d’assemblage CATIA V5 (aperçu du fichier)" } }
       ]
     },
 
@@ -662,7 +662,7 @@ window.PORTFOLIO = {
       period: "2024–2025",
       team: ["Assane Ndir", "Ibrahima Diouf", "Moulaye Abdoul Aziz Dabakh Ndong"],
       supervisor: "Dr Ameth Maloum Fall",
-      cover: "img/al-specimen-stress.webp", coverFit: "contain",
+      cover: "al-specimen-stress.webp", coverFit: "contain",
       tags: [{ en: "Materials", fr: "Matériaux" }, { en: "Tensile test", fr: "Essai de traction" }, "SolidWorks Simulation", "ASTM E8"],
       facts: [
         { label: { en: "Yield strength", fr: "Limite élastique" }, value: "≈ 277 MPa" },
@@ -709,9 +709,9 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/al-curve.webp", caption: { en: "Stress-strain curve", fr: "Courbe contrainte-déformation" } },
-        { src: "img/al-specimen-stress.webp", caption: { en: "Von Mises stress in the simulation", fr: "Contrainte de Von Mises en simulation" } },
-        { src: "img/al-simulation.webp", caption: { en: "Stress, strain, displacement and mesh", fr: "Contrainte, déformation, déplacement et maillage" } }
+        { src: "al-curve.webp", caption: { en: "Stress-strain curve", fr: "Courbe contrainte-déformation" } },
+        { src: "al-specimen-stress.webp", caption: { en: "Von Mises stress in the simulation", fr: "Contrainte de Von Mises en simulation" } },
+        { src: "al-simulation.webp", caption: { en: "Stress, strain, displacement and mesh", fr: "Contrainte, déformation, déplacement et maillage" } }
       ]
     },
 
@@ -727,7 +727,7 @@ window.PORTFOLIO = {
       period: "2025–2026",
       team: ["Stanislas Diamé Sarr", "Ibrahima Diouf", "Assane Ndir"],
       supervisor: "M. Ndiaye",
-      cover: "img/grinder.webp",
+      cover: "grinder.webp",
       tags: ["Maintenance", { en: "Failure analysis", fr: "Analyse de défaillance" }, { en: "Criticality matrix", fr: "Matrice de criticité" }],
       facts: [],
       sections: {
@@ -770,10 +770,10 @@ window.PORTFOLIO = {
         }
       },
       gallery: [
-        { src: "img/grinder.webp", caption: { en: "The grinder", fr: "L’affûteuse" } },
-        { src: "img/grinder-belts.webp", caption: { en: "Belt drive", fr: "Transmission par courroies" } },
-        { src: "img/grinder-bellows.webp", caption: { en: "Protective bellows", fr: "Soufflet de protection" } },
-        { src: "img/grinder-controls.webp", caption: { en: "Control panel", fr: "Pupitre de commande" } }
+        { src: "grinder.webp", caption: { en: "The grinder", fr: "L’affûteuse" } },
+        { src: "grinder-belts.webp", caption: { en: "Belt drive", fr: "Transmission par courroies" } },
+        { src: "grinder-bellows.webp", caption: { en: "Protective bellows", fr: "Soufflet de protection" } },
+        { src: "grinder-controls.webp", caption: { en: "Control panel", fr: "Pupitre de commande" } }
       ]
     }
   ],

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iboudiouf29.github.io/sitemap.xml

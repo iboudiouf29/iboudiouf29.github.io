@@ -58,10 +58,9 @@ window.PORTFOLIO = {
       {
         title: { en: "Research motivation", fr: "Motivation pour la recherche" },
         text: {
-          en: "To work on mechanisms that save energy and assist people, at the meeting point of structures, actuation and control.",
-          fr: "Travailler sur des mécanismes qui économisent l’énergie et assistent les personnes, à la rencontre des structures, de l’actionnement et de la commande."
-        },
-        confirm: true
+          en: "To build assistance that holds without power and releases without resistance, first for work in pressurised gloves, then for people who grip tools for long periods.",
+          fr: "Concevoir une assistance qui tient sans énergie et se relâche sans résistance, d’abord pour le travail en gant pressurisé, puis pour les personnes qui serrent longtemps des outils."
+        }
       }
     ],
 
@@ -273,60 +272,166 @@ window.PORTFOLIO = {
     },
 
     {
-      id: "exoskeleton",
-      status: "concept",
-      title: { en: "Variable-stiffness exoskeleton", fr: "Exosquelette à raideur variable" },
-      summary: {
-        en: "My core research direction: origami-inspired, bistable mechanisms that could lower the energy an exoskeleton needs.",
-        fr: "Mon axe de recherche principal : des mécanismes bistables inspirés de l’origami pour réduire l’énergie nécessaire à un exosquelette."
+      "id": "exoskeleton",
+      "status": "concept",
+      "title": {
+        "en": "Bistable wrist and hand assist for pressurised-glove work",
+        "fr": "Assistance bistable du poignet et de la main pour le travail en gant pressurisé"
       },
-      diagram: "kresling",
-      tags: [{ en: "Origami structures", fr: "Structures origami" }, { en: "Bistability", fr: "Bistabilité" }, { en: "Passive energy storage", fr: "Stockage passif d’énergie" }],
-      facts: [],
-      sections: {
-        overview: {
-          en: "A research concept exploring energy-efficient exoskeleton mechanisms inspired by origami structures and bistable mechanical systems. There is no functional prototype.",
-          fr: "Un concept de recherche sur des mécanismes d’exosquelette économes en énergie, inspirés des structures origami et des systèmes mécaniques bistables. Il n’existe pas de prototype fonctionnel."
+      "summary": {
+        "en": "Hold without power, release without resistance: my research proposal for a compact cable-driven assist device.",
+        "fr": "Tenir sans énergie, relâcher sans résistance : ma proposition de recherche pour un dispositif d’assistance compact à câbles."
+      },
+      "context": {
+        "en": "Master’s research proposal (30 months)",
+        "fr": "Proposition de recherche de master (30 mois)"
+      },
+      "cover": "bistable-hand.svg",
+      "coverFit": "contain",
+      "tags": [
+        {
+          "en": "Bistable mechanism",
+          "fr": "Mécanisme bistable"
         },
-        problem: {
-          en: "An assistive exoskeleton should be stiff when it carries a load and compliant when the wearer moves freely. Obtaining both with motors alone costs energy and mass.",
-          fr: "Un exosquelette d’assistance doit être raide quand il supporte une charge et souple quand la personne bouge librement. Obtenir les deux avec des moteurs seuls coûte de l’énergie et de la masse."
+        {
+          "en": "Cable transmission",
+          "fr": "Transmission par câbles"
         },
-        objectives: {
-          en: ["Variable mechanical stiffness", "Passive energy storage", "Lightweight structures", "Reduced actuator energy requirements", "Human-machine interaction"],
-          fr: ["Raideur mécanique variable", "Stockage passif d’énergie", "Structures légères", "Besoin énergétique réduit des actionneurs", "Interaction homme-machine"]
+        {
+          "en": "Electromyography",
+          "fr": "Électromyographie"
         },
-        architecture: {
-          en: "Concept: bistable origami-inspired modules placed at a joint, switching between stable states of different stiffness, so that a position can be held without continuous motor effort.",
-          fr: "Concept : des modules bistables inspirés de l’origami placés au niveau d’une articulation, qui basculent entre des états stables de raideur différente, pour tenir une position sans effort moteur continu.",
-          confirm: true
+        {
+          "en": "Space applications",
+          "fr": "Applications spatiales"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "en": "Mass target on the forearm",
+            "fr": "Masse visée sur l’avant-bras"
+          },
+          "value": {
+            "en": "< 0.6 kg",
+            "fr": "< 0,6 kg"
+          }
         },
-        components: {
-          en: ["Foldable origami-inspired modules", "Bistable elements", "Low-power actuator to switch states", "Sensors for joint position and user intent"],
-          fr: ["Modules pliables inspirés de l’origami", "Éléments bistables", "Actionneur basse consommation pour changer d’état", "Capteurs de position articulaire et d’intention"],
-          confirm: true
+        {
+          "label": {
+            "en": "Grip assistance target",
+            "fr": "Assistance de préhension visée"
+          },
+          "value": "≈ 30 N"
         },
-        challenges: {
-          en: ["Which geometry gives a useful and repeatable stiffness change?", "Can the materials survive repeated folding?", "How can states be switched safely next to the body?", "How much actuator energy is really saved?"],
-          fr: ["Quelle géométrie donne une variation de raideur utile et répétable ?", "Les matériaux résistent-ils à des pliages répétés ?", "Comment changer d’état en sécurité près du corps ?", "Quelle énergie d’actionnement économise-t-on réellement ?"],
-          confirm: true
+        {
+          "label": {
+            "en": "Planned duration",
+            "fr": "Durée prévue"
+          },
+          "value": {
+            "en": "30 months",
+            "fr": "30 mois"
+          }
+        }
+      ],
+      "sections": {
+        "overview": {
+          "en": "A research proposal for a compact cable-driven device that assists gripping in pressurised gloves. A motor closes the hand, a bistable mechanical lock holds the grip without electricity, the cables go slack on release, and a light wrist support keeps an efficient gripping posture. No prototype has been built yet.",
+          "fr": "Une proposition de recherche pour un dispositif compact à câbles qui assiste la préhension dans un gant pressurisé. Un moteur ferme la main, un verrou mécanique bistable maintient la prise sans électricité, les câbles se détendent au relâchement et un léger support de poignet conserve une posture efficace. Aucun prototype n’est encore construit."
         },
-        contribution: {
-          en: "This is the research direction I have chosen to explore. The work carried out will be documented here.",
-          fr: "C’est l’axe de recherche que j’ai choisi d’explorer. Les travaux menés seront documentés ici.",
-          confirm: true
+        "problem": {
+          "en": "Astronauts must squeeze against the stiffness of a pressurised glove for every grip, which tires the hand and forearm. A powered NASA prototype reduced closing effort in several subjects, but many then needed more effort to open their fingers.",
+          "fr": "Les astronautes doivent vaincre la raideur du gant pressurisé à chaque prise, ce qui fatigue la main et l’avant-bras. Un prototype motorisé de la NASA a réduit l’effort de fermeture chez plusieurs sujets, mais beaucoup ont ensuite dû forcer davantage pour ouvrir les doigts."
         },
-        results: {
-          en: "Conceptual research proposal. No experimental results.",
-          fr: "Proposition de recherche au stade du concept. Aucun résultat expérimental."
+        "objectives": {
+          "en": [
+            "Define the requirements",
+            "Model the glove resistance and the lock",
+            "Design and build one device",
+            "Develop its controller",
+            "Validate it on the bench and with volunteers"
+          ],
+          "fr": [
+            "Définir le cahier des charges",
+            "Modéliser la résistance du gant et le verrou",
+            "Concevoir et fabriquer un dispositif",
+            "Développer sa commande",
+            "Le valider au banc et avec des volontaires"
+          ]
         },
-        future: {
-          en: ["Review the literature on Kresling and other bistable origami", "Model stiffness and energy numerically", "Build and test a bench-scale module"],
-          fr: ["Étudier la littérature sur l’origami de Kresling et les autres origamis bistables", "Modéliser numériquement la raideur et l’énergie", "Fabriquer et tester un module à l’échelle du banc"],
-          confirm: true
+        "architecture": {
+          "en": "Cables routed along the back of the index, middle and ring fingers are pulled by one miniature motor in a forearm module. A bistable over-centre lock captures the tension and a small actuator trips it. A state machine runs four states: free, assisting, locked and released.",
+          "fr": "Des câbles passant sur le dos de l’index, du majeur et de l’annulaire sont tirés par un moteur miniature logé sur l’avant-bras. Un verrou bistable à point mort dépassé retient la tension et un petit actionneur le déclenche. Une machine à états en gère quatre : libre, assistance, verrouillé et relâché."
+        },
+        "components": {
+          "en": [
+            "Finger rings and dorsal cables",
+            "Forearm actuator module with one miniature motor",
+            "Bistable over-centre lock and trip actuator",
+            "Adjustable wrist support",
+            "Fingertip force sensors and finger position sensor",
+            "Microcontroller"
+          ],
+          "fr": [
+            "Bagues de doigts et câbles dorsaux",
+            "Module d’avant-bras avec un moteur miniature",
+            "Verrou bistable et actionneur de déclenchement",
+            "Support de poignet réglable",
+            "Capteurs de force aux bouts des doigts et capteur de position",
+            "Microcontrôleur"
+          ]
+        },
+        "challenges": {
+          "en": [
+            "Holding reliably while releasing freely",
+            "Keeping the hand always able to open, including on power loss",
+            "Keeping the palm thin and the module light",
+            "Learning electromyography and human testing"
+          ],
+          "fr": [
+            "Maintenir de façon fiable tout en relâchant librement",
+            "Garantir que la main peut toujours s’ouvrir, même sans alimentation",
+            "Garder une paume fine et un module léger",
+            "Apprendre l’électromyographie et les essais humains"
+          ]
+        },
+        "contribution": {
+          "en": "I wrote this research proposal. Its originality, the combination of power-free locking, free opening, passive wrist support and dorsal routing, remains to be confirmed by a systematic review.",
+          "fr": "J’ai rédigé cette proposition de recherche. Son originalité, qui réunit verrouillage sans énergie, ouverture libre, support passif du poignet et câbles dorsaux, reste à confirmer par une revue systématique."
+        },
+        "results": {
+          "en": "Proposal stage, no experimental results. Design targets, not predictions: at least 20% less flexor muscle activity during sustained grip, at least 70% less electrical energy during holding than continuous motor holding, and extensor activity on opening within 5% of the glove alone.",
+          "fr": "Stade de la proposition, aucun résultat expérimental. Objectifs de conception, et non prédictions : au moins 20 % d’activité des fléchisseurs en moins pendant la prise maintenue, au moins 70 % d’énergie électrique en moins qu’un maintien par moteur, et une activité des extenseurs à l’ouverture à moins de 5 % de celle du gant seul."
+        },
+        "future": {
+          "en": [
+            "Months 1–6: literature review and requirements",
+            "Months 7–11: modelling and concept selection",
+            "Months 12–18: working prototype",
+            "Months 19–22: bench tests and redesign",
+            "Months 23–26: volunteer study, after ethics approval",
+            "Months 27–30: thesis, paper and defence"
+          ],
+          "fr": [
+            "Mois 1–6 : revue de littérature et cahier des charges",
+            "Mois 7–11 : modélisation et choix du concept",
+            "Mois 12–18 : prototype fonctionnel",
+            "Mois 19–22 : essais au banc et reconception",
+            "Mois 23–26 : étude avec volontaires, après avis éthique",
+            "Mois 27–30 : mémoire, article et soutenance"
+          ]
         }
       },
-      gallery: []
+      "gallery": [
+        {
+          "src": "bistable-hand.svg",
+          "caption": {
+            "en": "Principle of the proposed device",
+            "fr": "Principe du dispositif proposé"
+          }
+        }
+      ]
     },
 
     {

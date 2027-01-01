@@ -58,8 +58,8 @@ window.PORTFOLIO = {
       {
         title: { en: "Research motivation", fr: "Motivation pour la recherche" },
         text: {
-          en: "To build assistance that holds without power and releases without resistance, first for work in pressurised gloves, then for people who grip tools for long periods.",
-          fr: "Concevoir une assistance qui tient sans énergie et se relâche sans résistance, d’abord pour le travail en gant pressurisé, puis pour les personnes qui serrent longtemps des outils."
+          en: "Being among the best, being useful to people. Using engineering sciens in order to do discoveries that will be a game changer for the population: that's where my study motivation comes from.",
+          fr: "Etre parmi les meilleurs, etre utile aux personnes. Utiliser les sciences de l'ingénierie pour faire des découvertes qui vont changer la vie des gens: c'est d'où me vient ma motivation."
         }
       }
     ],
@@ -93,7 +93,7 @@ window.PORTFOLIO = {
 
   certifications: [
     { name: "MATLAB Onramp", issuer: "MathWorks, 2026", image: "matlab-certificate.webp" },
-    { name: "Simulink Onramp", issuer: "MathWorks" }
+    { name: "Simulink Onramp", issuer: "MathWorks, 2026", image: "simulink-certificate.jpeg" }
   ],
 
   skills: [
@@ -751,7 +751,7 @@ window.PORTFOLIO = {
       gallery: [
         { src: "press-cad.webp", caption: { en: "Assembly model", fr: "Modèle d’assemblage" } },
         { src: "press-drawing.webp", caption: { en: "Drawing sheet with exploded view", fr: "Mise en plan avec vue éclatée" } },
-        { src: "catia-exercise.webp", small: true, caption: { en: "CATIA V5 assembly exercise (file preview)", fr: "Exercice d’assemblage CATIA V5 (aperçu du fichier)" } }
+        { src: "catia-exercise.jpeg", small: true, caption: { en: "CATIA V5 assembly exercise (file preview)", fr: "Exercice d’assemblage CATIA V5 (aperçu du fichier)" } }
       ]
     },
 

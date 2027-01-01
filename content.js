@@ -14,8 +14,8 @@ window.PORTFOLIO = {
   profile: {
     firstName: "Ibrahima",
     lastName: "DIOUF",
-    role: { en: "Aspiring Mechatronics Engineer", fr: "Elève-ingénieur en Mécatronique" },
-    tagline: { en: "Engineering research enthusiast", fr: "Passionné de recherche en ingénierie" },
+    role: { en: "Aspiring Mechatronics Engineer", fr: "Futur ingénieur en mécatronique" },
+    tagline: { en: "Engineering research enthusiast | Future innovator", fr: "Passionné de recherche en ingénierie | Futur innovateur" },
     statement: { en: "Engineering beyond boundaries.", fr: "L’ingénierie au-delà des limites." },
     support: {
       en: "Exploring the intersection of mechanical intelligence, robotics and human-centered innovation.",
@@ -50,16 +50,16 @@ window.PORTFOLIO = {
       {
         title: { en: "Engineering philosophy", fr: "Philosophie d’ingénieur" },
         text: {
-          en: "Understand the problem before choosing the solution, check it by calculation, then make it something that can actually be built and eventually ameliorate it.",
-          fr: "Comprendre le problème avant de choisir la solution, la vérifier par le calcul, puis en faire quelque chose que l’on peut réellement fabriquer et éventullement l'améliorer."
+          en: "Understand the problem before choosing the solution, check it by calculation, then make it something that can actually be built.",
+          fr: "Comprendre le problème avant de choisir la solution, la vérifier par le calcul, puis en faire quelque chose que l’on peut réellement fabriquer."
         },
-        confirm=true
-        },
+        confirm: true
+      },
       {
         title: { en: "Research motivation", fr: "Motivation pour la recherche" },
         text: {
-          en: "Being the best, being useful to people, using engineering sciences in order to do descoveries that will be a game changer for the population: that's where my study motivation comes from.",
-          fr: "Etre le meilleur, etre utile aux personnes, utiliser les science de l'ingénieur dans le but de faire des découvertes qui vont changer la vies des gens: c'est d'où me vient ma motivation."
+          en: "To build assistance that holds without power and releases without resistance, first for work in pressurised gloves, then for people who grip tools for long periods.",
+          fr: "Concevoir une assistance qui tient sans énergie et se relâche sans résistance, d’abord pour le travail en gant pressurisé, puis pour les personnes qui serrent longtemps des outils."
         }
       }
     ],
@@ -283,8 +283,8 @@ window.PORTFOLIO = {
         "fr": "Tenir sans énergie, relâcher sans résistance : ma proposition de recherche pour un dispositif d’assistance compact à câbles."
       },
       "context": {
-        "en": "Research proposal",
-        "fr": "Proposition de recherche"
+        "en": "Master’s research proposal (30 months)",
+        "fr": "Proposition de recherche de master (30 mois)"
       },
       "cover": "bistable-hand.svg",
       "coverFit": "contain",

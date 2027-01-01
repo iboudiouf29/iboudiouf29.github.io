@@ -53,6 +53,8 @@ window.PORTFOLIO = {
           en: "Understand the problem before choosing the solution, check it by calculation, then make it something that can actually be built and eventually ameliorate it.",
           fr: "Comprendre le problème avant de choisir la solution, la vérifier par le calcul, puis en faire quelque chose que l’on peut réellement fabriquer et éventullement l'améliorer."
         },
+        confirm=true
+        },
       {
         title: { en: "Research motivation", fr: "Motivation pour la recherche" },
         text: {

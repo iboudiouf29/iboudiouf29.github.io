@@ -14,7 +14,7 @@ window.PORTFOLIO = {
   profile: {
     firstName: "Ibrahima",
     lastName: "DIOUF",
-    role: { en: "Aspiring Mechatronics Engineer", fr: "Futur ingénieur en mécatronique" },
+    role: { en: "Aspiring Mechatronics Engineer", fr: "Futur ingénieur en Mécatronique" },
     tagline: { en: "Engineering research enthusiast | Future innovator", fr: "Passionné de recherche en ingénierie | Futur innovateur" },
     statement: { en: "Engineering beyond boundaries.", fr: "L’ingénierie au-delà des limites." },
     support: {
@@ -283,8 +283,8 @@ window.PORTFOLIO = {
         "fr": "Tenir sans énergie, relâcher sans résistance : ma proposition de recherche pour un dispositif d’assistance compact à câbles."
       },
       "context": {
-        "en": "Master’s research proposal (30 months)",
-        "fr": "Proposition de recherche de master (30 mois)"
+        "en": "Research proposal",
+        "fr": "Proposition de recherche"
       },
       "cover": "bistable-hand.svg",
       "coverFit": "contain",

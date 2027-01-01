@@ -14,8 +14,8 @@ window.PORTFOLIO = {
   profile: {
     firstName: "Ibrahima",
     lastName: "DIOUF",
-    role: { en: "Aspiring Mechatronics Engineer", fr: "Futur ingénieur en mécatronique" },
-    tagline: { en: "Engineering research enthusiast | Future innovator", fr: "Passionné de recherche en ingénierie | Futur innovateur" },
+    role: { en: "Aspiring Mechatronics Engineer", fr: "Eleve-ingénieur en mécatronique" },
+    tagline: { en: "Engineering research enthusiast", fr: "Passionné de recherche en ingénierie" },
     statement: { en: "Engineering beyond boundaries.", fr: "L’ingénierie au-delà des limites." },
     support: {
       en: "Exploring the intersection of mechanical intelligence, robotics and human-centered innovation.",
@@ -50,8 +50,8 @@ window.PORTFOLIO = {
       {
         title: { en: "Engineering philosophy", fr: "Philosophie d’ingénieur" },
         text: {
-          en: "Understand the problem before choosing the solution, check it by calculation, then make it something that can actually be built.",
-          fr: "Comprendre le problème avant de choisir la solution, la vérifier par le calcul, puis en faire quelque chose que l’on peut réellement fabriquer."
+          en: "Understand the problem before choosing the solution, check it by calculation, then make it something that can actually be built and eventually ameliorate it.",
+          fr: "Comprendre le problème avant de choisir la solution, la vérifier par le calcul, puis en faire quelque chose que l’on peut réellement fabriquer et éventuellement l'améliorer."
         },
         confirm: true
       },
